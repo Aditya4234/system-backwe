@@ -1,0 +1,3 @@
+MongoDB Connected: ac-usewekc-shard-00-01.xbg04x9.mongodb.net
+Server running on port 5000
+Health check: http://localhost:5000/api/health
